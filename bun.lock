@@ -5,7 +5,7 @@
     "": {
       "name": "ponpoko-binance-th-assistant",
       "dependencies": {
-        "@ponpoko-app/surface-sdk": "file:./vendor/ponpoko-app-surface-sdk-1.3.2.tgz",
+        "@ponpoko-app/surface-sdk": "file:./vendor/ponpoko-app-surface-sdk-1.4.0.tgz",
         "decimal.js": "10.6.0",
       },
       "devDependencies": {
@@ -15,7 +15,7 @@
     },
   },
   "packages": {
-    "@ponpoko-app/surface-sdk": ["@ponpoko-app/surface-sdk@./vendor/ponpoko-app-surface-sdk-1.3.2.tgz", { "bin": { "ponpoko-surface": "./bin/ponpoko-surface.mjs" } }, "sha512-PDtEDOaQNr8ut3vTq5Y9oMqjDchdK1PwrO59Hsr7jhZWlAQ9nWZAqCRyevlDIS4ys+4lUI46GGPlw6obetqnWg=="],
+    "@ponpoko-app/surface-sdk": ["@ponpoko-app/surface-sdk@./vendor/ponpoko-app-surface-sdk-1.4.0.tgz", { "bin": { "ponpoko-surface": "./bin/ponpoko-surface.mjs" } }, "sha512-hU1CXomDPut1I0Qull6NFPg2YZYwU6/KOgcnQQxdsPCRu0QgN2FJgi9kWfELMx1ZA54xD0/aqNyyRGfGOwMTWw=="],
 
     "@types/bun": ["@types/bun@1.4.4", "", { "dependencies": { "bun-types": "1.4.4" } }, "sha512-9wkRDXUXK124pEnAutE6n/l18j+i9GC5IAHK8TmX/2nlySETmky0OU6yL5U8pW1AoKh++AN9auDCr647BfurjQ=="],
 

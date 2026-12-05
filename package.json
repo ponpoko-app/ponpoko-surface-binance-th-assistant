@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@ponpoko-app/surface-sdk": "file:./vendor/ponpoko-app-surface-sdk-1.3.2.tgz",
+    "@ponpoko-app/surface-sdk": "file:./vendor/ponpoko-app-surface-sdk-1.4.0.tgz",
     "decimal.js": "10.6.0"
   },
   "devDependencies": {
