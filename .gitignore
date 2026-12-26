@@ -11,3 +11,5 @@ dist/
 *.sqlite3-*
 .env
 .env.*
+
+.ponpoko-build/
